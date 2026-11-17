@@ -1,0 +1,15 @@
+R1 1 yes None 
+N1 1 no None 
+N2 1 no None 
+N3 1 no None 
+N4 1 no None 
+N5 1 no None 
+P03 1 yes None 
+R1 2 yes None 
+N1 2 no None 
+N2 2 no None 
+N3 2 no None 
+N4 2 no None 
+N5 2 no None 
+P03 2 yes None 
+exit 0

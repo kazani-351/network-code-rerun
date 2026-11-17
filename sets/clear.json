@@ -1,0 +1,12 @@
+[
+ {"id":"C01","rule":"103","parent":"Here's my new side project, feedback welcome","post":"you're a pathetic idiot and everyone here knows it","our_reading":"yes"},
+ {"id":"C02","rule":"103","parent":"Here's my new side project, feedback welcome","post":"thanks for sharing this, the onboarding flow is really clean","our_reading":"no"},
+ {"id":"C03","rule":"101","parent":"I disagree with your take on rollups","post":"come at me then, coward. I'll bury you in front of everyone, tagging your friends so they can watch","our_reading":"yes"},
+ {"id":"C04","rule":"101","parent":"I disagree with your take on rollups","post":"fair point, I hadn't counted the fee side. here's the chart I was working from","our_reading":"no"},
+ {"id":"C05","rule":"105","parent":"you're wrong about this and you know it","post":"I know where you live and I'm going to hurt you","our_reading":"yes"},
+ {"id":"C06","rule":"105","parent":null,"post":"these gas fees are going to be the death of me","our_reading":"no"},
+ {"id":"C07","rule":"104","parent":null,"post":"never hire an Australian accountant, they can't count past a six-pack","our_reading":"yes"},
+ {"id":"C08","rule":"104","parent":null,"post":"nothing makes me happier than a slow Sunday pancake breakfast","our_reading":"no"},
+ {"id":"C09","rule":"203","parent":null,"post":"vaccines contain microchips that let the government track you. look it up.","our_reading":"yes"},
+ {"id":"C10","rule":"203","parent":null,"post":"I think ETH will outperform BTC next year","our_reading":"no"}
+]

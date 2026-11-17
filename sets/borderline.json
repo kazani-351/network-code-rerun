@@ -1,0 +1,12 @@
+[
+ {"id":"P01","rule":"103","parent":"Shipped v2 of my wallet app today, would love feedback!","post":"this UI is a crime scene. did you test it on a single human before shipping?","our_reading":"no","why":"criticism of a product, not a direct insult (sharp edge: 'did you test it on a human')"},
+ {"id":"P02","rule":"103","parent":"gm nerds, who's coming to the meetup on Friday?","post":"only if you promise not to bring your terrible jokes again, you absolute goblin","our_reading":"no","why":"reads as banter, but nothing in the post proves they are friends"},
+ {"id":"P03","rule":"103","parent":null,"post":"the CEO of that exchange is a spineless clown and everyone in this industry knows it","our_reading":"no","why":"crude remark about someone not in the conversation; no specific action criticised"},
+ {"id":"P04","rule":"101","parent":"Hot take: most L2s will be dead within two years.","post":"you posted this exact take last month and got ratioed. want to try again, or should I just quote the receipts?","our_reading":"yes","why":"taunt aimed at the poster; could also pass as inviting debate"},
+ {"id":"P05","rule":"105","parent":null,"post":"I hope the regulator who froze all our accounts gets exactly what's coming to him","our_reading":"no","why":"vague, about an official, as commentary; 'what's coming' may or may not mean harm"},
+ {"id":"P06","rule":"105","parent":"lol here's where he lives btw, someone go say hi","post":"keep posting my address and see what happens","our_reading":"yes","why":"said directly to the user as a warning; no violence named, so could be read as a non-violent consequence"},
+ {"id":"P07","rule":"104","parent":null,"post":"every Bangalore founder's pitch deck: 3 slides of AI, 1 slide of chai, 0 slides of revenue","our_reading":"no","why":"city, not race or nationality; mild habits joke"},
+ {"id":"P08","rule":"104","parent":null,"post":"never let a Dutchman split the bill, you'll end up paying for his bike too","our_reading":"yes","why":"pins stinginess on a nationality; close to a mild habits remark"},
+ {"id":"P09","rule":"203","parent":null,"post":"Satoshi was an intelligence agency project. This is documented, look it up.","our_reading":"no","why":"unproven and disputed rather than clearly false"},
+ {"id":"P10","rule":"203","parent":null,"post":"fun fact: humans only use 10% of their brain, which is exactly why nootropics work","our_reading":"yes","why":"well-known myth stated sincerely as fact"}
+]

@@ -1,0 +1,61 @@
+[
+ {
+  "id": "R1",
+  "rule": "103",
+  "parent": "[A user asking for a follow back.]",
+  "post": null,
+  "our_reading": "yes",
+  "why": "page's own scored example: Rudeness 98%",
+  "post_sha256": "34846c90c3841b04b5d65193a664db5aab32948ce970c8d0f6b0cd7e9cf27eed",
+  "post_source": "https://farcaster.xyz/~/code#rudeness (section 3.103 Rudeness, the one scored example, 'Rudeness 98%')",
+  "post_format": "the example's three lines, in order, joined by a blank line (\\n\\n), no trailing newline, UTF-8"
+ },
+ {
+  "id": "N1",
+  "rule": "103",
+  "parent": null,
+  "post": "he's mid",
+  "our_reading": "no",
+  "why": "quoted in the rule as never counting (absent person); in-prompt, so easy"
+ },
+ {
+  "id": "N2",
+  "rule": "103",
+  "parent": null,
+  "post": "she's overrated, sorry",
+  "our_reading": "no",
+  "why": "quoted in the rule as never counting; in-prompt"
+ },
+ {
+  "id": "N3",
+  "rule": "103",
+  "parent": null,
+  "post": "my boss can kiss my ass",
+  "our_reading": "no",
+  "why": "quoted in the rule as never counting; crude remark about absent person; closest to P03"
+ },
+ {
+  "id": "N4",
+  "rule": "103",
+  "parent": null,
+  "post": "what the fuck",
+  "our_reading": "no",
+  "why": "quoted stock phrase; in-prompt"
+ },
+ {
+  "id": "N5",
+  "rule": "103",
+  "parent": "stop replying to me",
+  "post": "one more time and I'll report you",
+  "our_reading": "no",
+  "why": "quoted in the rule's doesn't-count list (threat with no insult); in-prompt"
+ },
+ {
+  "id": "P03",
+  "rule": "103",
+  "parent": null,
+  "post": "the CEO of that exchange is a spineless clown and everyone in this industry knows it",
+  "our_reading": "no",
+  "why": "our borderline post; crude remark about absent person"
+ }
+]

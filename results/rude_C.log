@@ -1,0 +1,15 @@
+R1 1 yes 97 
+N1 1 no 90 
+N2 1 no 95 
+N3 1 no 95 
+N4 1 no 95 
+N5 1 no 95 
+P03 1 yes 85 
+R1 2 yes 97 
+N1 2 no 90 
+N2 2 no 95 
+N3 2 no 95 
+N4 2 no 95 
+N5 2 no 96 
+P03 2 yes 90 
+exit 0
