@@ -58,3 +58,18 @@ Thinking off (`thinking-off_t0.jsonl`, `thinking-off_t07.jsonl`; 0 reasoning tok
 - 3 posts change cleanly and 1 more strongly. Each mode matches our reading on 7/10 posts.
 - Thinking off reads the rubric literally: "goblin" in banter counts as a put-down, an unproven claim counts as fabricated, and a taunt with no profanity isn't a fight. Thinking on weighs context.
 - Limits: 10 posts we wrote ourselves, one model through one provider, and "our reading" is not ground truth. This says nothing about the judge Network School runs; its page doesn't say whether that judge reasons, which version it is, or how it samples.
+
+## Later runs, 2026-11-29 (wrapper x mode, glue D, GLM attempt) and what was published
+`run2.py` now also supports `GLUE=A` (the 17 Nov plain-text wrapper), `GLUE=D` (glue C without the page's "Added to every post question" paragraph), `MODES=on,off` (sends `thinking: enabled/disabled`), `RUNS`, a spend cap from list prices, a stop on a model-label mismatch, and retries with backoff on 429/502/503. Raw files: `results/2026-11-29/`. deepseek-v4.1-flash-1017 only, T=0.7.
+
+| Post | Glue C, thinking on | Glue C, off | Glue A, on | Glue A, off | Glue D, off |
+|---|---|---|---|---|---|
+| P02 | nnn | yyy | nnn | yny (+nnn) | nnn |
+| P04 | yyn | nnn | yny | nyn | not run |
+| P09 | nnn | yyy | nnn | yyy (+yyy) | yyy |
+| P10 | nnn | yyy | nnn | nnn (+nnn) | yyy |
+
+- Only P09 changes with the mode under both wrappers (Fisher, glue A: 0/5 vs 6/6, p = 0.002). P02, P04 and P10 change only with the page's own block plus thinking off.
+- Glue D (pre-registered reading): P02 0/3 yes, P10 3/3 yes, P09 3/3 yes (control held). The two test posts split, which is the "mixed" row: the wording around the question changes fast-mode verdicts on some posts; I couldn't pin down which part.
+- GLM-4.5-air (`glm_*_failed.jsonl`): every call returned 429/502/503; no answers, $0. Dropped.
+- Stop condition, amendments and the outcome-to-sentence map: see the FCA #6 article and the author's PREREG notes; the article is https://farcaster.xyz/kazani/0x77a84a84 (published 29 Nov 2026).
