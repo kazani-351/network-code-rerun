@@ -11,6 +11,7 @@ Everything here is small and cheap: 162 model calls, about $0.08 in total.
 | Path | What |
 |---|---|
 | `run.py` | The harness. One rule question per post, one model call each. |
+| `run2.py` | 29 Nov 2026 harness: the page's own input block (glue C), several models, `THINKING=off`, a spend cap, and a stop if the provider's model label doesn't match the request. Usage is in its header. Results are in `results/2026-11-29/` and `RESULTS.md`. |
 | `questions.json` | The 24 "Asked of the model" questions, copied verbatim from https://farcaster.xyz/~/code. Unchanged between the 17 Oct 2026 capture and a re-capture on 17 Nov 2026. The text belongs to its authors. |
 | `sets/borderline.json` | 10 made-up posts written to sit near a rule's "doesn't count" line. |
 | `sets/clear.json` | 10 made-up clear-cut posts (5 obvious yes, 5 obvious no). |

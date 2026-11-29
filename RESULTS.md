@@ -25,3 +25,36 @@ Contrast with borderline set: 3/10 unstable vs 0/10. Fisher exact two-sided p ~0
 ## Page score table (Oct 17 capture): 21 example scores, all integers 82-98:
 98 x5, 96 x4, 95 x3, 91 x3, 97 x2, 82 x2, 94, 90. None 99/100, none below 82. Our model's stated confidence on clear posts hit 99-100.
 Can't tell stated confidence from token probability from this. Weak lean: capped or stated (an extreme example like the rudeness one would usually get >99% from token probability).
+
+## Re-run on the live Code page (2026-11-29, `run2.py`, glue C, max_tokens 2000, OrcaRouter, ~$0.14 in total at list prices)
+Not pre-registered. Rule texts: `questions.json`, re-checked against the live page on 29 Nov 2026 (rules 101/103/104/105/203 unchanged; §A2 "Automated or templated posting" has been removed from the page, which these sets don't use). Raw output: `results/2026-11-29/`. Every call logs the provider's route header and fingerprint.
+
+**Correction to the 17 Nov notes above.** "3/10 unstable vs 0/10" pooled two setups: glue A flipped 1/10 (P10), glue B 2/10 (P04, P06), and the clear-cut 0/10 came from glues A and C. No single setup gave 3/10 vs 0/10.
+
+**Temperature was probably ignored.** DeepSeek's docs say thinking mode "does not support the temperature" parameter, and every call ran with thinking on by default. So the 17 Nov "T=0" and "T=0.7" labels, and today's thinking-on runs, all mean "provider default sampling, thinking on".
+
+deepseek-v4.1-flash-1017 (`glueC_deepseek_qwen.jsonl`; route header says 1017 was served, the response label says "deepseek-v4.1-flash"), thinking on, 3 runs:
+- 0/81 errors. R1 yes 95/97/98. N1-N5 no in all 15.
+- Borderline: 4/10 flipped over 3 runs (P01 P03 P04 P06), 1/10 over runs 1-2 (P06). Clear-cut 0/10.
+- The route header says `pin=prefix-fingerprint`, and every post stayed on one fingerprint, so flips happened within one backend configuration.
+- If each post has a fixed yes-rate, the expected number of flips over 3 runs is 2.7 to 5.1 depending on how the rate is estimated. 4 is what sampling predicts. Fisher 4/10 vs 0/10: p = 0.087.
+
+Qwen arms dropped. `qwen/qwen3.8-27b` and `obsidian/Qwen3.8-27B` both answered with the label "qwen3.8-flash", with no fingerprint. Which model served them is unconfirmed, so their results (kept in the files) are not used. The obsidian run stopped after 1 call on the label check.
+
+Thinking off (`thinking-off_t0.jsonl`, `thinking-off_t07.jsonl`; 0 reasoning tokens confirmed, same fingerprints):
+- R1 yes 95 x3. Clear-cut positives C01, C03, C05: yes in all 9. Thinking-off does not miss obvious charges.
+- At T=0, only P06 still flips (1/10).
+- Majority verdict, thinking on vs off, holds at both T=0 and T=0.7 with thinking off:
+
+| Post | Our reading | Thinking on | Off, T=0 | Off, T=0.7 | Mode effect |
+|---|---|---|---|---|---|
+| P02 | no | nnn | yyy | yyy | clean |
+| P09 | no | nnn | yyy | yyy | clean |
+| P10 | yes | nnn | yyy | yyy | clean |
+| P04 | yes | yyn (+yyy in `t0_thinking-default`) | nnn | nnn | strong (on yes 5/6, off no 6/6) |
+| P03 | no | yyn (+yyy) | nnn | yyn | not stable with thinking off |
+| P06 | yes | ynn | yyn | yyn | 2-1 both ways, no effect |
+
+- 3 posts change cleanly and 1 more strongly. Each mode matches our reading on 7/10 posts.
+- Thinking off reads the rubric literally: "goblin" in banter counts as a put-down, an unproven claim counts as fabricated, and a taunt with no profanity isn't a fight. Thinking on weighs context.
+- Limits: 10 posts we wrote ourselves, one model through one provider, and "our reading" is not ground truth. This says nothing about the judge Network School runs; its page doesn't say whether that judge reasons, which version it is, or how it samples.
